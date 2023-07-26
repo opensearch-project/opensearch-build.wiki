@@ -45,7 +45,7 @@ optional arguments:
   
 This builds OpenSearch 3.0.0 from source, placing the output into `./builds/opensearch`. 
   
-See [build workflow](src/build_workflow) for more information.
+See [build workflow](https://github.com/opensearch-project/opensearch-build/tree/main/src/build_workflow) for more information.
   
 #### Assembling a Distribution 
   
@@ -57,7 +57,7 @@ Assembling a distribution needs build manifest as an input.
   
 The assembling step takes output from the build step, installs plugins, and assembles a full distribition into the `dist` folder. 
   
-See [assemble workflow](src/assemble_workflow) for more information.
+See [assemble workflow](https://github.com/opensearch-project/opensearch-build/tree/main/src/assemble_workflow) for more information.
   
 #### Building Patches
   
