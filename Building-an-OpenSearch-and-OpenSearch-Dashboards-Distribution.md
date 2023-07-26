@@ -23,6 +23,24 @@ Then build from source:
 ```bash
 ./build.sh manifests/3.0.0/opensearch-3.0.0.yml 
 ```
+
+Additional arguments:
+```
+optional arguments:
+  -h, --help            show this help message and exit
+  -l, --lock            Generate a stable reference manifest.
+  -s, --snapshot        Build snapshot.
+  -c [COMPONENTS ...], --component [COMPONENTS ...]
+                        Rebuild one or more components.
+  --keep                Do not delete the working temporary directory.
+  -p {linux,darwin,windows}, --platform {linux,darwin,windows}
+                        Platform to build.
+  -a {x64,arm64}, --architecture {x64,arm64}
+                        Architecture to build.
+  -v, --verbose         Show more verbose output.
+  -d {tar,zip,rpm,deb}, --distribution {tar,zip,rpm,deb}
+                        Distribution to build.
+```
   
 This builds OpenSearch 3.0.0 from source, placing the output into `./builds/opensearch`. 
   
